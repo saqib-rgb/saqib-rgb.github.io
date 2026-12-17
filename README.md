@@ -1,4 +1,3 @@
-# Moved
+# Moved to NyquistZone
 
-These tutorials now live at https://nyquistzone.github.io (source: github.com/nyquistzone/nyquistzone.github.io).
-This repository only redirects old links.
+These tutorials now live at **[nyquistzone.github.io](https://nyquistzone.github.io)**.
